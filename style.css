@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  padding: 20px;
+  border-right: 1px solid #222;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 12px 0;
+  color: #b3b3b3;
+  cursor: pointer;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  color: #fff;
+}
+
+.playlist-box {
+  background: #242424;
+  padding: 16px;
+  border-radius: 8px;
+  margin-top: 30px;
+}
+
+.playlist-box button {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px 30px;
+  background: linear-gradient(#1e1e1e, #000);
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.nav-buttons button {
+  background: #000;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 50%;
+  padding: 6px 10px;
+  margin-right: 8px;
+}
+
+.login-btn {
+  background: #fff;
+  color: #000;
+  border-radius: 20px;
+  padding: 8px 18px;
+  font-weight: 600;
+  border: none;
+}
+
+/* Hero */
+.hero h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.hero-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.hero-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #242424;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.hero-card img {
+  width: 64px;
+  height: 64px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.hero-card:hover {
+  background: #2a2a2a;
+}
+
+/* Playlists */
+.playlist-section {
+  margin-top: 40px;
+}
+
+.playlist-section h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.playlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 20px;
+}
+
+.playlist-card {
+  background: #181818;
+  padding: 16px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.playlist-card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.playlist-card:hover {
+  background: #242424;
+}
+
+.playlist-card p {
+  font-size: 13px;
+  color: #b3b3b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+}
